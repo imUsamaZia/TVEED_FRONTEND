@@ -1,0 +1,244 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-sans;
+}
+/* Apply Tailwind-like styles to react-calendar */
+.custom-calendar {
+  @apply !w-full !max-w-[670px]  !px-[20px] !rounded-[9px]  !py-[15px] bg-white !border-none;
+}
+
+.custom-calendar .react-calendar__month-view__weekdays {
+  @apply !grid !grid-cols-7 !gap-1 font-bold  rounded-md;
+}
+.react-calendar__month-view__weekdays__weekday {
+  @apply !text-textColor !font-normal !text-[15px];
+}
+.custom-calendar .react-calendar__month-view__days {
+  @apply !grid !grid-cols-7 !gap-1 mt-5;
+}
+
+.custom-calendar .react-calendar__tile {
+  @apply h-10 flex items-center justify-center text-sm font-medium rounded-md bg-white hover:bg-indigo-50 transition;
+}
+
+/* .custom-calendar .react-calendar__tile--now {
+  @apply !bg-bgBlue !rounded-full !text-white !border !border-blue-300 !shadow-sm;
+} */
+
+.custom-calendar .react-calendar__tile--active {
+  @apply shadow-lg  !bg-bgBlue !rounded-[8px] !w-[36px] !h-[36px] !text-white !border; /* Highlight selected date */
+}
+/* .react-calendar__tile--active > abbr {
+  @apply !mt-[1px] !mr-[2px];
+} */
+abbr:where([title]) {
+  text-decoration: auto !important;
+}
+/* .class=" custom-calendar" */
+.custom-calendar .react-calendar__navigation button {
+  @apply text-gray-700 text-base m-1;
+}
+
+.custom-calendar .react-calendar__month-view__weekdays__weekday {
+  @apply text-indigo-700 font-semibold uppercase; /* Extra highlight for weekday names */
+}
+
+.custom-calendar .react-calendar__month-view__days__day--neighboringMonth {
+  @apply text-gray-400; /* Dim neighboring month days */
+}
+
+/* Optional: Add hover effects for better interactivity */
+.custom-calendar .react-calendar__tile:hover {
+  @apply bg-indigo-100 text-indigo-700 cursor-pointer;
+}
+
+.Input_feilds {
+  @apply flex items-start gap-[9px] lg:justify-between justify-start flex-col lg:flex-row w-full;
+}
+.react-calendar__navigation__next2-button,
+.react-calendar__navigation__prev2-button {
+  @apply hidden;
+}
+.react-calendar__navigation {
+  @apply relative;
+}
+.react-calendar__navigation__prev-button {
+  @apply absolute right-[46px] top-[6px]  !text-[30px] !text-[#848A95];
+}
+.react-calendar__navigation__next-button {
+  @apply !text-[30px] !text-[#848A95];
+}
+.react-calendar__navigation button:enabled:hover,
+.react-calendar__navigation button:enabled:focus {
+  @apply !bg-white;
+}
+
+.react-calendar__navigation__label {
+  @apply !justify-start !flex !items-center !font-medium !mt-[8px] sm:!text-[28px] !text-[17px] !text-subheadingColor;
+}
+.react-calendar__month-view__days__day--neighboringMonth,
+.react-calendar__month-view__days__day {
+  @apply !text-subheadingColor !text-[18px];
+}
+/* flex class */
+.commonFlex {
+  @apply flex items-center justify-center;
+}
+/* common corder */
+.commonBorder {
+  @apply border-borderColor border border-solid;
+}
+@media (max-width: 520px) {
+  .show-below-520 {
+    display: block !important;
+    width: 16% !important;
+  }
+}
+
+@media (min-width: 521px) {
+  .show-below-520 {
+    display: none !important;
+    width: 100% !important;
+  }
+}
+
+/* new project styling start */
+.commonSection {
+  @apply mb-6 w-full mx-auto bg-white shadow rounded-[10px];
+}
+.arrowSection {
+  @apply w-full flex items-center justify-between cursor-pointer px-6 pt-6;
+}
+.basic_information_Input_feilds {
+  @apply flex items-start gap-[9px] lg:justify-between justify-start flex-col  w-full;
+}
+.label {
+  @apply block text-sm font-medium text-headingColor;
+}
+.campaign_label {
+  @apply block sm:text-sm text-[15px] font-semibold text-headingColor;
+}
+.cursor-not-allowed {
+  cursor: not-allowed;
+}
+
+/* For Chrome, Safari, Edge, and other WebKit-based browsers */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.country-list {
+  @apply sm:!w-[450px] !w-[250px]
+  /* width: 300px !important; */
+  /* width: 100% !important; */;
+}
+/* For Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Optional: General styling to ensure a consistent look */
+input[type="number"] {
+  appearance: textfield;
+}
+.flag-dropdown {
+  border-radius: 8px 0px 0px 8px !important;
+}
+.react-tel-input .selected-flag {
+  border-radius: 8px 0 0 8px !important;
+}
+/* campaign page */
+
+.forteen_six_hundred {
+  @apply text-base font-semibold text-headingColor;
+}
+.forteen_four_hundred {
+  @apply text-base font-normal text-[#667085];
+}
+.blue_btn {
+  @apply text-[#00508D] text-[11px] font-medium;
+}
+.border_style {
+  @apply border border-borderColor rounded-lg;
+}
+.flex_col_row {
+  @apply sm:flex-row flex-col;
+}
+.error_text {
+  @apply text-red-600 sm:text-[12px] text-[10px];
+}
+/* loader styling */
+.loader {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-block;
+  border-top: 3px solid #fff;
+  border-right: 3px solid transparent;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+  
+._cUP1np9gMvFQrcPftuf.xahN8AEzyAvQtVj17TPv {
+    margin-top: 66px !important;
+    margin-bottom: 30px !important;
+}
+
+._bfq2ICzWNjlQBZ0iR8a._HXU7z7D2yodu_AjAve8 {
+    min-height: 539px !important;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #a0aec0; 
+  border-radius: 4px;
+}
+
